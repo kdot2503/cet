@@ -1,0 +1,5 @@
+{
+  "name": "CarePulse++",
+  "description": "Smart Patient Monitoring & Hospital Resource Optimization System with deterministic clinical risk computation and resource stress modeling.",
+  "requestFramePermissions": []
+}

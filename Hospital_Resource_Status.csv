@@ -1,0 +1,2 @@
+hospital_id,total_beds,occupied_beds,icu_beds_total,icu_beds_occupied,er_capacity,er_occupied,ongoing_operations_count,available_doctors,available_nurses,ventilators_available,ambulance_available_count,room_temperature_celsius,oxygen_supply_level_percent,total_patients_current
+1,200,178,40,24,30,24,10,11,13,10,5,25.5,91,155
